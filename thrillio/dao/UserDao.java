@@ -21,7 +21,7 @@ public class UserDao {
 
     private static final String DB_URL = "jdbc:mysql://localhost:3306/jid_thrillio?useSSL=false";
     private static final String DB_USER = "root";
-    private static final String DB_PASSWORD = "***REMOVED***";  // Update this if your XAMPP MySQL has a password
+    private static final String DB_PASSWORD = System.getenv("DB_PASSWORD");  // Set this before starting the server
 
     public List<User> getUsers() {
         return DataStore.getUsers();

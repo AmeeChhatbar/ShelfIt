@@ -30,6 +30,7 @@ A Java web application for managing and sharing bookmarks, including books and w
 2. Database Setup:
 
    - Run the `init.sql` script to create the database schema
+   - Set the `DB_PASSWORD` environment variable to your MySQL root password before starting Tomcat
 
 3. Application Deployment:
    - Deploy the WAR file to Tomcat's webapps directory

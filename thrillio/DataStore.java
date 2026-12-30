@@ -39,7 +39,7 @@ public class DataStore {
             e.printStackTrace();
         }
         
-        try (Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/jid_thrillio?useSSL=false", "root", "***REMOVED***");
+        try (Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/jid_thrillio?useSSL=false", "root", System.getenv("DB_PASSWORD"));
                 Statement stmt = conn.createStatement();) {
                 loadUsers(stmt);
                 loadWebLinks(stmt);

@@ -22,7 +22,7 @@ import thrillio.managers.BookmarkManager;
 public class BookmarkDao {
     private static final String DB_URL = "jdbc:mysql://localhost:3306/jid_thrillio?useSSL=false";
     private static final String DB_USER = "root";
-    private static final String DB_PASSWORD = "***REMOVED***";  // Updated to match UserDao password
+    private static final String DB_PASSWORD = System.getenv("DB_PASSWORD");  // Set this before starting the server
     
     public List<List<Bookmark>> getBookmarks() {
         return DataStore.getBookmarks();
